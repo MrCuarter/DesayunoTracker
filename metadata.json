@@ -1,0 +1,5 @@
+{
+  "name": "DesayunoTracker",
+  "description": "Una aplicación visual y rápida para registrar los desayunos de los estudiantes en clase, con análisis nutricional potenciado por IA.",
+  "requestFramePermissions": []
+}
